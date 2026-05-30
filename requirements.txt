@@ -1,0 +1,21 @@
+# Core runtime
+# Pinned to <2 because torch wheels for macOS x86_64 cap at 2.2, which
+# requires NumPy 1.x. Drop the upper bound on Linux / arm64 / Windows.
+numpy>=1.26,<2
+
+# MCP server + client (real protocol path)
+mcp>=1.2
+
+# Real local semantic embeddings (default RC_EMBEDDER=minilm).
+# Pulls a small bi-encoder (~80MB) the first time it runs.
+sentence-transformers>=2.7,<5
+
+# Real model / judge path (optional; offline mock needs no key)
+anthropic>=0.39
+
+# Loads .env at package import (see .env.example). Optional: if missing,
+# env vars are read from the shell as usual.
+python-dotenv>=1.0
+
+# Tests
+pytest>=8.0

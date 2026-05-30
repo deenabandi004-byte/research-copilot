@@ -1,0 +1,587 @@
+[
+  {
+    "id": "GQ-001",
+    "persona": "SMB admin",
+    "primary_theme": "onboarding",
+    "turns": [
+      {
+        "speaker": "interviewer",
+        "text": "Before we dig in, give me a sense of your role and what you were trying to do with the product."
+      },
+      {
+        "speaker": "participant",
+        "text": "We are a twelve-person agency. I was setting things up for the whole team and needed to get everyone in by end of day so we could use it on Monday."
+      },
+      {
+        "speaker": "interviewer",
+        "text": "Thanks for making the time. Walk me through a recent experience with the product."
+      },
+      {
+        "speaker": "participant",
+        "text": "Honestly the onboarding felt long. I had to create an account, verify my email, then walk through five setup screens before I could do anything useful."
+      },
+      {
+        "speaker": "interviewer",
+        "text": "Got it. Can you say more about what that was like for you?"
+      },
+      {
+        "speaker": "participant",
+        "text": "If the onboarding had a clearer guided setup, I would have been productive on day one instead of day three."
+      },
+      {
+        "speaker": "interviewer",
+        "text": "When that happened, what was the impact on you or the team?"
+      },
+      {
+        "speaker": "participant",
+        "text": "We lost a full afternoon to the onboarding. By the time everyone was set up, the project we wanted to use this for was already half-done in another tool."
+      }
+    ]
+  },
+  {
+    "id": "GQ-002",
+    "persona": "enterprise PM",
+    "primary_theme": "onboarding",
+    "turns": [
+      {
+        "speaker": "interviewer",
+        "text": "Before we dig in, give me a sense of your role and what you were trying to do with the product."
+      },
+      {
+        "speaker": "participant",
+        "text": "I am a product manager at a four thousand person company. Setup involved coordinating with IT for SSO, which the onboarding flow did not anticipate."
+      },
+      {
+        "speaker": "interviewer",
+        "text": "Thanks for making the time. Walk me through a recent experience with the product."
+      },
+      {
+        "speaker": "participant",
+        "text": "The getting started checklist was confusing. It was not clear which steps were required versus optional, so I skipped the wrong ones and got stuck."
+      },
+      {
+        "speaker": "interviewer",
+        "text": "Got it. Can you say more about what that was like for you?"
+      },
+      {
+        "speaker": "participant",
+        "text": "A shorter getting started flow with sensible defaults would have saved me from the confusing setup screens."
+      },
+      {
+        "speaker": "interviewer",
+        "text": "When that happened, what was the impact on you or the team?"
+      },
+      {
+        "speaker": "participant",
+        "text": "Rollout slipped by two weeks because we had to redo the org setup once IT got involved. That made my exec sponsor visibly impatient with the evaluation."
+      }
+    ]
+  },
+  {
+    "id": "GQ-003",
+    "persona": "solo designer",
+    "primary_theme": "onboarding",
+    "turns": [
+      {
+        "speaker": "interviewer",
+        "text": "Before we dig in, give me a sense of your role and what you were trying to do with the product."
+      },
+      {
+        "speaker": "participant",
+        "text": "I work freelance, so it is just me. I was evaluating this on a Sunday because I had time to actually sit and try things."
+      },
+      {
+        "speaker": "interviewer",
+        "text": "Thanks for making the time. Walk me through a recent experience with the product."
+      },
+      {
+        "speaker": "participant",
+        "text": "First time setup asked me to invite my whole team before I had even tried the product myself, which felt backwards and slowed down our initial setup."
+      },
+      {
+        "speaker": "interviewer",
+        "text": "Got it. Can you say more about what that was like for you?"
+      },
+      {
+        "speaker": "participant",
+        "text": "I would redo the first time setup so that trying the product comes before any team invitation step in onboarding."
+      },
+      {
+        "speaker": "interviewer",
+        "text": "When that happened, what was the impact on you or the team?"
+      },
+      {
+        "speaker": "participant",
+        "text": "I almost gave up and went back to my old tool. If a friend had not told me to skip the team invite step, I would have written this product off entirely."
+      }
+    ]
+  },
+  {
+    "id": "GQ-004",
+    "persona": "SMB admin",
+    "primary_theme": "pricing",
+    "turns": [
+      {
+        "speaker": "interviewer",
+        "text": "Before we dig in, give me a sense of your role and what you were trying to do with the product."
+      },
+      {
+        "speaker": "participant",
+        "text": "We are a small marketing team, eight seats. Cost is the first thing my boss looks at, so I was trying to figure out what plan to recommend."
+      },
+      {
+        "speaker": "interviewer",
+        "text": "Thanks for making the time. Walk me through a recent experience with the product."
+      },
+      {
+        "speaker": "participant",
+        "text": "The pricing page was hard to parse. The tiers all looked similar and I could not tell what justified the jump in cost to the higher plan."
+      },
+      {
+        "speaker": "interviewer",
+        "text": "Got it. Can you say more about what that was like for you?"
+      },
+      {
+        "speaker": "participant",
+        "text": "Clearer pricing tiers and an upfront billing breakdown would make the upgrade decision much easier."
+      },
+      {
+        "speaker": "interviewer",
+        "text": "When that happened, what was the impact on you or the team?"
+      },
+      {
+        "speaker": "participant",
+        "text": "I ended up not recommending the upgrade. The CFO said no when I could not explain the price jump, and we are still on the cheaper plan that is missing the analytics feature we actually need."
+      }
+    ]
+  },
+  {
+    "id": "GQ-005",
+    "persona": "enterprise PM",
+    "primary_theme": "pricing",
+    "turns": [
+      {
+        "speaker": "interviewer",
+        "text": "Before we dig in, give me a sense of your role and what you were trying to do with the product."
+      },
+      {
+        "speaker": "participant",
+        "text": "Our procurement process needs a fixed quote up front. I was building the budget case for the next fiscal year and needed numbers I could defend."
+      },
+      {
+        "speaker": "interviewer",
+        "text": "Thanks for making the time. Walk me through a recent experience with the product."
+      },
+      {
+        "speaker": "participant",
+        "text": "Billing surprised us. We upgraded expecting one price and the invoice was higher because of per-seat charges nobody flagged during the sales call."
+      },
+      {
+        "speaker": "interviewer",
+        "text": "Got it. Can you say more about what that was like for you?"
+      },
+      {
+        "speaker": "participant",
+        "text": "If the plan comparison showed exactly which feature unlocks at each price, the cost would feel justified."
+      },
+      {
+        "speaker": "interviewer",
+        "text": "When that happened, what was the impact on you or the team?"
+      },
+      {
+        "speaker": "participant",
+        "text": "Finance bounced our renewal back twice because the per-seat charges did not match what I had submitted. It cost us a month and a half of back-and-forth."
+      }
+    ]
+  },
+  {
+    "id": "GQ-006",
+    "persona": "solo designer",
+    "primary_theme": "pricing",
+    "turns": [
+      {
+        "speaker": "interviewer",
+        "text": "Before we dig in, give me a sense of your role and what you were trying to do with the product."
+      },
+      {
+        "speaker": "participant",
+        "text": "I pay for my own tools, so it has to be worth it on a per-month basis to me personally. There is no expense report to hide behind."
+      },
+      {
+        "speaker": "interviewer",
+        "text": "Thanks for making the time. Walk me through a recent experience with the product."
+      },
+      {
+        "speaker": "participant",
+        "text": "For a small team the plans feel expensive. I would pay if the value were clearer, but the cheaper tier is missing the one feature we actually need."
+      },
+      {
+        "speaker": "interviewer",
+        "text": "Got it. Can you say more about what that was like for you?"
+      },
+      {
+        "speaker": "participant",
+        "text": "Per-seat billing charges should be shown before checkout so the plan price is not a surprise on the invoice."
+      },
+      {
+        "speaker": "interviewer",
+        "text": "When that happened, what was the impact on you or the team?"
+      },
+      {
+        "speaker": "participant",
+        "text": "I am still on the cheaper tier and I work around the missing feature manually. It saves money but adds maybe two hours a week of busywork."
+      }
+    ]
+  },
+  {
+    "id": "GQ-007",
+    "persona": "SMB admin",
+    "primary_theme": "mobile",
+    "turns": [
+      {
+        "speaker": "interviewer",
+        "text": "Before we dig in, give me a sense of your role and what you were trying to do with the product."
+      },
+      {
+        "speaker": "participant",
+        "text": "Our team is mostly remote and a lot of us check things on phones during the day. The mobile app is supposed to be where we get quick visibility."
+      },
+      {
+        "speaker": "interviewer",
+        "text": "Thanks for making the time. Walk me through a recent experience with the product."
+      },
+      {
+        "speaker": "participant",
+        "text": "The mobile app crashes whenever I open a long report on my phone. On iOS especially it freezes and I have to force close it."
+      },
+      {
+        "speaker": "interviewer",
+        "text": "Got it. Can you say more about what that was like for you?"
+      },
+      {
+        "speaker": "participant",
+        "text": "If the mobile app stopped crashing on large reports, I would actually use it on my phone day to day."
+      },
+      {
+        "speaker": "interviewer",
+        "text": "When that happened, what was the impact on you or the team?"
+      },
+      {
+        "speaker": "participant",
+        "text": "We stopped sending people to the mobile app. Now we just send long-form emails with PDFs, which kind of defeats the point of having a live dashboard."
+      }
+    ]
+  },
+  {
+    "id": "GQ-008",
+    "persona": "enterprise PM",
+    "primary_theme": "mobile",
+    "turns": [
+      {
+        "speaker": "interviewer",
+        "text": "Before we dig in, give me a sense of your role and what you were trying to do with the product."
+      },
+      {
+        "speaker": "participant",
+        "text": "Our field sales team is on Android phones in customer meetings. Mobile is not a nice-to-have for us, it is the primary surface."
+      },
+      {
+        "speaker": "interviewer",
+        "text": "Thanks for making the time. Walk me through a recent experience with the product."
+      },
+      {
+        "speaker": "participant",
+        "text": "Everything is slow on mobile. Loading the dashboard on Android takes forever compared to the desktop site."
+      },
+      {
+        "speaker": "interviewer",
+        "text": "Got it. Can you say more about what that was like for you?"
+      },
+      {
+        "speaker": "participant",
+        "text": "The Android app needs to load the dashboard faster; the mobile experience lags the desktop site badly."
+      },
+      {
+        "speaker": "interviewer",
+        "text": "When that happened, what was the impact on you or the team?"
+      },
+      {
+        "speaker": "participant",
+        "text": "Sales reps started taking screenshots of the desktop dashboard before going into meetings, because the Android app is too slow to be usable live."
+      }
+    ]
+  },
+  {
+    "id": "GQ-009",
+    "persona": "solo designer",
+    "primary_theme": "mobile",
+    "turns": [
+      {
+        "speaker": "interviewer",
+        "text": "Before we dig in, give me a sense of your role and what you were trying to do with the product."
+      },
+      {
+        "speaker": "participant",
+        "text": "I use the mobile app to triage notifications when I am away from my desk. Tap, glance, get back to it."
+      },
+      {
+        "speaker": "interviewer",
+        "text": "Thanks for making the time. Walk me through a recent experience with the product."
+      },
+      {
+        "speaker": "participant",
+        "text": "There is a bug on the phone app where tapping a notification opens the wrong screen. It has been broken for weeks."
+      },
+      {
+        "speaker": "interviewer",
+        "text": "Got it. Can you say more about what that was like for you?"
+      },
+      {
+        "speaker": "participant",
+        "text": "Fixing the notification bug on the phone app is the single thing that would improve mobile for me."
+      },
+      {
+        "speaker": "interviewer",
+        "text": "When that happened, what was the impact on you or the team?"
+      },
+      {
+        "speaker": "participant",
+        "text": "I muted notifications because tapping them sends me to the wrong place. So now I miss things I would otherwise want to act on."
+      }
+    ]
+  },
+  {
+    "id": "GQ-010",
+    "persona": "SMB admin",
+    "primary_theme": "integrations",
+    "turns": [
+      {
+        "speaker": "interviewer",
+        "text": "Before we dig in, give me a sense of your role and what you were trying to do with the product."
+      },
+      {
+        "speaker": "participant",
+        "text": "We live in Slack and our CRM. Any tool that does not talk to those two is extra work for me to bridge by hand every day."
+      },
+      {
+        "speaker": "interviewer",
+        "text": "Thanks for making the time. Walk me through a recent experience with the product."
+      },
+      {
+        "speaker": "participant",
+        "text": "We really need a Slack integration. Right now I export data manually and paste it in, which defeats the point of having an API at all."
+      },
+      {
+        "speaker": "interviewer",
+        "text": "Got it. Can you say more about what that was like for you?"
+      },
+      {
+        "speaker": "participant",
+        "text": "A native Slack integration and a stable webhook would let us drop the manual export step entirely."
+      },
+      {
+        "speaker": "interviewer",
+        "text": "When that happened, what was the impact on you or the team?"
+      },
+      {
+        "speaker": "participant",
+        "text": "I spend about an hour a day copy-pasting between this product and Slack. That hour was supposed to be the time this tool saved me in the first place."
+      }
+    ]
+  },
+  {
+    "id": "GQ-011",
+    "persona": "enterprise PM",
+    "primary_theme": "integrations",
+    "turns": [
+      {
+        "speaker": "interviewer",
+        "text": "Before we dig in, give me a sense of your role and what you were trying to do with the product."
+      },
+      {
+        "speaker": "participant",
+        "text": "We have a Zapier setup that feeds three downstream systems. The integration is load-bearing for our weekly reporting pipeline."
+      },
+      {
+        "speaker": "interviewer",
+        "text": "Thanks for making the time. Walk me through a recent experience with the product."
+      },
+      {
+        "speaker": "participant",
+        "text": "The Zapier connection kept breaking. Every time the webhook fired it sent duplicate records into our CRM."
+      },
+      {
+        "speaker": "interviewer",
+        "text": "Got it. Can you say more about what that was like for you?"
+      },
+      {
+        "speaker": "participant",
+        "text": "If the Zapier integration stopped sending duplicate records, our CRM sync through the API would finally be reliable."
+      },
+      {
+        "speaker": "interviewer",
+        "text": "When that happened, what was the impact on you or the team?"
+      },
+      {
+        "speaker": "participant",
+        "text": "Duplicate records broke our weekly executive report twice last quarter. I had to write a reconciliation script in Python just to clean up the Zapier mess."
+      }
+    ]
+  },
+  {
+    "id": "GQ-012",
+    "persona": "solo designer",
+    "primary_theme": "integrations",
+    "turns": [
+      {
+        "speaker": "interviewer",
+        "text": "Before we dig in, give me a sense of your role and what you were trying to do with the product."
+      },
+      {
+        "speaker": "participant",
+        "text": "I am a one-person shop, but I still need things to flow between Figma, Notion, and my client billing tool."
+      },
+      {
+        "speaker": "interviewer",
+        "text": "Thanks for making the time. Walk me through a recent experience with the product."
+      },
+      {
+        "speaker": "participant",
+        "text": "I wish it connected to our existing tools. Without a proper integration or API access we cannot automate any of the handoff."
+      },
+      {
+        "speaker": "interviewer",
+        "text": "Got it. Can you say more about what that was like for you?"
+      },
+      {
+        "speaker": "participant",
+        "text": "Proper API access and prebuilt integrations are what we need to automate the handoff between our tools."
+      },
+      {
+        "speaker": "interviewer",
+        "text": "When that happened, what was the impact on you or the team?"
+      },
+      {
+        "speaker": "participant",
+        "text": "I picked a competitor for the last project specifically because it had a Figma plugin. I would prefer this product but the integration gap blocked it."
+      }
+    ]
+  },
+  {
+    "id": "GQ-013",
+    "persona": "SMB admin",
+    "primary_theme": "support",
+    "turns": [
+      {
+        "speaker": "interviewer",
+        "text": "Before we dig in, give me a sense of your role and what you were trying to do with the product."
+      },
+      {
+        "speaker": "participant",
+        "text": "When something breaks, I am the one our team comes to. So when I cannot answer a question fast, the whole team is waiting on me."
+      },
+      {
+        "speaker": "interviewer",
+        "text": "Thanks for making the time. Walk me through a recent experience with the product."
+      },
+      {
+        "speaker": "participant",
+        "text": "Support response time is rough. I opened a ticket about a billing issue and did not hear back for four days."
+      },
+      {
+        "speaker": "interviewer",
+        "text": "Got it. Can you say more about what that was like for you?"
+      },
+      {
+        "speaker": "participant",
+        "text": "Faster support response times and a visible ticket status would make outages far less stressful."
+      },
+      {
+        "speaker": "interviewer",
+        "text": "When that happened, what was the impact on you or the team?"
+      },
+      {
+        "speaker": "participant",
+        "text": "Twice in the last quarter we had to switch to a backup tool for a day or two because support could not unblock us in time. That is bad for trust."
+      }
+    ]
+  },
+  {
+    "id": "GQ-014",
+    "persona": "enterprise PM",
+    "primary_theme": "support",
+    "turns": [
+      {
+        "speaker": "interviewer",
+        "text": "Before we dig in, give me a sense of your role and what you were trying to do with the product."
+      },
+      {
+        "speaker": "participant",
+        "text": "We have an SLA we need to hit with our internal customers. Vendor responsiveness directly feeds into that number every month."
+      },
+      {
+        "speaker": "interviewer",
+        "text": "Thanks for making the time. Walk me through a recent experience with the product."
+      },
+      {
+        "speaker": "participant",
+        "text": "The documentation is thin. When I had a question the help articles did not cover it and the chat support was slow to reply."
+      },
+      {
+        "speaker": "interviewer",
+        "text": "Got it. Can you say more about what that was like for you?"
+      },
+      {
+        "speaker": "participant",
+        "text": "Better documentation and quicker chat support replies would cut the number of support tickets we file."
+      },
+      {
+        "speaker": "interviewer",
+        "text": "When that happened, what was the impact on you or the team?"
+      },
+      {
+        "speaker": "participant",
+        "text": "I had to escalate to our account manager twice to get tickets moved along. That is fine once, but it is becoming the only way to get a real response."
+      }
+    ]
+  },
+  {
+    "id": "GQ-015",
+    "persona": "solo designer",
+    "primary_theme": "support",
+    "turns": [
+      {
+        "speaker": "interviewer",
+        "text": "Before we dig in, give me a sense of your role and what you were trying to do with the product."
+      },
+      {
+        "speaker": "participant",
+        "text": "There is no one else to ask, so when I am stuck I am really stuck. Support is my safety net."
+      },
+      {
+        "speaker": "interviewer",
+        "text": "Thanks for making the time. Walk me through a recent experience with the product."
+      },
+      {
+        "speaker": "participant",
+        "text": "When something breaks, getting help is painful. The support team is friendly but the reply time on tickets is too long for an urgent problem."
+      },
+      {
+        "speaker": "interviewer",
+        "text": "Got it. Can you say more about what that was like for you?"
+      },
+      {
+        "speaker": "participant",
+        "text": "If the support team replied to urgent tickets within a day, the slow response time problem would mostly disappear."
+      },
+      {
+        "speaker": "interviewer",
+        "text": "When that happened, what was the impact on you or the team?"
+      },
+      {
+        "speaker": "participant",
+        "text": "I lost a half-day of billable work last week waiting for a chat reply on something the docs should have covered. That is real money to me as a freelancer."
+      }
+    ]
+  }
+]

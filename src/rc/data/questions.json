@@ -1,0 +1,27 @@
+[
+  {
+    "id": "Q1",
+    "theme": "onboarding",
+    "text": "What frustrates users about onboarding and initial setup?"
+  },
+  {
+    "id": "Q2",
+    "theme": "pricing",
+    "text": "How do users feel about pricing, plans, and billing?"
+  },
+  {
+    "id": "Q3",
+    "theme": "mobile",
+    "text": "What problems are users hitting on the mobile app?"
+  },
+  {
+    "id": "Q4",
+    "theme": "integrations",
+    "text": "What integrations do users want or struggle with?"
+  },
+  {
+    "id": "Q5",
+    "theme": "support",
+    "text": "What do users say about customer support and documentation?"
+  }
+]
