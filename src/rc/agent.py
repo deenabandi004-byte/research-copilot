@@ -46,9 +46,7 @@ class LocalAgent:
         result = tools.theme_summarization(
             self.store, self.model, question, k=k, max_quotes=max_quotes
         )
-        trace.append(
-            f"theme_summarization -> {len(result['citations'])} quotes cited"
-        )
+        trace.append(f"theme_summarization -> {len(result['citations'])} quotes cited")
         return AgentAnswer(
             question=question,
             answer=result["summary"],
@@ -78,37 +76,33 @@ class MCPAgent:
         from mcp.client.stdio import stdio_client
 
         env = {**os.environ, "PYTHONPATH": self._src}
-        params = StdioServerParameters(
-            command=sys.executable, args=["-m", "rc.server"], env=env
-        )
+        params = StdioServerParameters(command=sys.executable, args=["-m", "rc.server"], env=env)
         trace: list[str] = []
-        async with stdio_client(params) as (read, write):
-            async with ClientSession(read, write) as session:
-                await session.initialize()
-                listed = await session.list_tools()
-                trace.append("tools: " + ", ".join(t.name for t in listed.tools))
+        async with (
+            stdio_client(params) as (read, write),
+            ClientSession(read, write) as session,
+        ):
+            await session.initialize()
+            listed = await session.list_tools()
+            trace.append("tools: " + ", ".join(t.name for t in listed.tools))
 
-                search_res = await session.call_tool(
-                    "semantic_search", {"query": question, "k": k}
-                )
-                retrieved = _content_json(search_res)
-                trace.append(f"semantic_search(k={k}) -> {len(retrieved)} hits")
+            search_res = await session.call_tool("semantic_search", {"query": question, "k": k})
+            retrieved = _content_json(search_res)
+            trace.append(f"semantic_search(k={k}) -> {len(retrieved)} hits")
 
-                summ_res = await session.call_tool(
-                    "theme_summarization",
-                    {"query": question, "k": k, "max_quotes": max_quotes},
-                )
-                result = _content_json(summ_res)
-                trace.append(
-                    f"theme_summarization -> {len(result['citations'])} quotes cited"
-                )
-                return AgentAnswer(
-                    question=question,
-                    answer=result["summary"],
-                    citations=result["citations"],
-                    retrieved=retrieved,
-                    trace=trace,
-                )
+            summ_res = await session.call_tool(
+                "theme_summarization",
+                {"query": question, "k": k, "max_quotes": max_quotes},
+            )
+            result = _content_json(summ_res)
+            trace.append(f"theme_summarization -> {len(result['citations'])} quotes cited")
+            return AgentAnswer(
+                question=question,
+                answer=result["summary"],
+                citations=result["citations"],
+                retrieved=retrieved,
+                trace=trace,
+            )
 
 
 def _content_json(call_result) -> dict | list:

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 520" width="820" height="520" role="img" aria-label="Terminal recording of make demo: research-copilot answers an onboarding question with citations">
+  <title>research-copilot: make demo</title>
+  <desc>A terminal window shows `make demo` running the offline pipeline. The agent retrieves quotes for an onboarding question and produces a cited answer referencing GQ-003#3, GQ-001#5, and GQ-002#1.</desc>
+
+  <defs>
+    <style>
+      .win  { fill: #0d1117; }
+      .bar  { fill: #161b22; }
+      .ttl  { fill: #8b949e; font: 12px "SF Mono","Monaco","Menlo","Consolas","Liberation Mono",monospace; }
+      .code { font: 13px "SF Mono","Monaco","Menlo","Consolas","Liberation Mono",monospace; }
+      .fg   { fill: #e6edf3; }
+      .mut  { fill: #8b949e; }
+      .prm  { fill: #7ee787; font-weight: 700; }
+      .cmd  { fill: #d2a8ff; }
+      .lbl  { fill: #ffa657; font-weight: 700; }
+      .str  { fill: #a5d6ff; }
+      .cit  { fill: #ffa657; font-weight: 700; }
+      .kw   { fill: #79c0ff; }
+    </style>
+  </defs>
+
+  <rect class="win" x="0" y="0" width="820" height="520" rx="12"/>
+  <rect class="bar" x="0" y="0" width="820" height="30" rx="12"/>
+  <rect class="bar" x="0" y="18" width="820" height="12"/>
+  <circle cx="18" cy="15" r="6" fill="#ff5f57"/>
+  <circle cx="38" cy="15" r="6" fill="#febc2e"/>
+  <circle cx="58" cy="15" r="6" fill="#28c840"/>
+  <text class="ttl" x="410" y="20" text-anchor="middle">research-copilot — make demo</text>
+
+  <g class="code">
+    <text x="22" y="60"><tspan class="prm">$</tspan> <tspan class="cmd">make demo</tspan></text>
+    <text x="22" y="82" class="mut">python -m rc.generate_data</text>
+    <text x="22" y="102" class="mut">Wrote 15 transcripts and 5 questions</text>
+    <text x="22" y="122" class="mut"><tspan class="kw">RC_EMBEDDER=</tspan>tfidf <tspan class="kw">RC_MODEL=</tspan>mock python scripts/demo.py \</text>
+    <text x="22" y="142" class="str">  "What frustrates users about onboarding and initial setup?"</text>
+
+    <text x="22" y="176"><tspan class="lbl">Q:</tspan> <tspan class="fg">What frustrates users about onboarding and initial setup?</tspan></text>
+
+    <text x="22" y="210" class="lbl">Trace:</text>
+    <text x="22" y="230" class="fg">  - <tspan class="kw">semantic_search</tspan>(k=6) -&gt; 6 hits</text>
+    <text x="22" y="250" class="fg">  - <tspan class="kw">theme_summarization</tspan> -&gt; 3 quotes cited</text>
+
+    <text x="22" y="284" class="lbl">Answer:</text>
+    <text x="22" y="304" class="fg">Across the interviews, several participants spoke to this question.</text>
+    <text x="22" y="324" class="fg">One participant said: <tspan class="str">"First time setup asked me to invite my</tspan></text>
+    <text x="22" y="344" class="str">whole team before I had even tried the product myself, which</text>
+    <text x="22" y="364" class="fg"><tspan class="str">felt backwards and slowed down our initial setup."</tspan> <tspan class="cit">[GQ-003#3]</tspan>.</text>
+    <text x="22" y="384" class="fg">One participant said: <tspan class="str">"If the onboarding had a clearer guided</tspan></text>
+    <text x="22" y="404" class="str">setup, I would have been productive on day one instead of day</text>
+    <text x="22" y="424" class="fg"><tspan class="str">three."</tspan> <tspan class="cit">[GQ-001#5]</tspan>. <tspan class="mut">…</tspan></text>
+
+    <text x="22" y="464"><tspan class="lbl">Citations:</tspan> <tspan class="cit">GQ-003#3, GQ-001#5, GQ-002#1</tspan></text>
+
+    <text x="22" y="498"><tspan class="prm">$</tspan> <tspan class="fg">▍</tspan></text>
+  </g>
+</svg>

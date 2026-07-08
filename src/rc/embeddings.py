@@ -35,13 +35,80 @@ _TOKEN = re.compile(r"[a-z0-9]+")
 # app problems" matching mobile quotes versus matching any long sentence that
 # happens to share words like "what", "are", and "the".
 _STOPWORDS = {
-    "a", "an", "and", "are", "as", "at", "be", "been", "but", "by", "can", "could",
-    "did", "do", "does", "for", "from", "had", "has", "have", "he", "her", "here",
-    "how", "i", "if", "in", "into", "is", "it", "its", "just", "me", "more", "most",
-    "my", "no", "not", "of", "on", "or", "our", "out", "she", "so", "some", "than",
-    "that", "the", "their", "them", "then", "there", "these", "they", "this", "those",
-    "to", "us", "very", "was", "we", "were", "what", "when", "where", "which", "who",
-    "why", "will", "with", "would", "you", "your",
+    "a",
+    "an",
+    "and",
+    "are",
+    "as",
+    "at",
+    "be",
+    "been",
+    "but",
+    "by",
+    "can",
+    "could",
+    "did",
+    "do",
+    "does",
+    "for",
+    "from",
+    "had",
+    "has",
+    "have",
+    "he",
+    "her",
+    "here",
+    "how",
+    "i",
+    "if",
+    "in",
+    "into",
+    "is",
+    "it",
+    "its",
+    "just",
+    "me",
+    "more",
+    "most",
+    "my",
+    "no",
+    "not",
+    "of",
+    "on",
+    "or",
+    "our",
+    "out",
+    "she",
+    "so",
+    "some",
+    "than",
+    "that",
+    "the",
+    "their",
+    "them",
+    "then",
+    "there",
+    "these",
+    "they",
+    "this",
+    "those",
+    "to",
+    "us",
+    "very",
+    "was",
+    "we",
+    "were",
+    "what",
+    "when",
+    "where",
+    "which",
+    "who",
+    "why",
+    "will",
+    "with",
+    "would",
+    "you",
+    "your",
 }
 
 
@@ -63,7 +130,7 @@ def _tokenize(text: str) -> list[str]:
 class Embedder(Protocol):
     """Anything that turns text into vectors and reports its dimension."""
 
-    def fit(self, corpus: list[str]) -> "Embedder": ...
+    def fit(self, corpus: list[str]) -> Embedder: ...
     def embed(self, texts: list[str]) -> np.ndarray: ...
 
 
@@ -80,7 +147,7 @@ class LocalTfidfEmbedder:
         self.vocab: dict[str, int] = {}
         self.idf: np.ndarray | None = None
 
-    def fit(self, corpus: list[str]) -> "LocalTfidfEmbedder":
+    def fit(self, corpus: list[str]) -> LocalTfidfEmbedder:
         vocab: dict[str, int] = {}
         doc_freq: dict[int, int] = {}
         for doc in corpus:
@@ -147,7 +214,7 @@ class SentenceTransformerEmbedder:
             ) from exc
         self._model = SentenceTransformer(self.model_name)
 
-    def fit(self, corpus: list[str]) -> "SentenceTransformerEmbedder":
+    def fit(self, corpus: list[str]) -> SentenceTransformerEmbedder:
         self._ensure_loaded()
         return self
 
@@ -173,7 +240,7 @@ class RemoteEmbedder:
     def __init__(self, model: str = "voyage-3") -> None:
         self.model = model
 
-    def fit(self, corpus: list[str]) -> "RemoteEmbedder":
+    def fit(self, corpus: list[str]) -> RemoteEmbedder:
         return self
 
     def embed(self, texts: list[str]) -> np.ndarray:

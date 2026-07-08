@@ -128,8 +128,7 @@ class LLMJudge:
                 model=self.model,
                 max_tokens=5,
                 system=(
-                    "Answer only YES or NO. Does the cited quote support the claim "
-                    "in the sentence?"
+                    "Answer only YES or NO. Does the cited quote support the claim in the sentence?"
                 ),
                 messages=[{"role": "user", "content": f"Sentence: {sent}\nQuotes:\n{quotes}"}],
             )

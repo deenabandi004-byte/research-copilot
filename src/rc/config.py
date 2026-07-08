@@ -43,9 +43,7 @@ def get_embedder() -> Embedder:
         return LocalTfidfEmbedder()
     if choice == "remote":
         return RemoteEmbedder()
-    raise ValueError(
-        f"Unknown RC_EMBEDDER={choice!r}. Expected one of: minilm, tfidf, remote."
-    )
+    raise ValueError(f"Unknown RC_EMBEDDER={choice!r}. Expected one of: minilm, tfidf, remote.")
 
 
 def get_model() -> Model:
@@ -58,9 +56,7 @@ def get_model() -> Model:
 def load_transcripts() -> list[dict]:
     path = DATA_DIR / "transcripts.json"
     if not path.exists():
-        raise FileNotFoundError(
-            f"{path} not found. Run: python -m rc.generate_data"
-        )
+        raise FileNotFoundError(f"{path} not found. Run: python -m rc.generate_data")
     return json.loads(path.read_text())
 
 

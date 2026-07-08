@@ -10,11 +10,11 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
-from rc import generate_data  # noqa: E402
-from rc.agent import LocalAgent  # noqa: E402
-from rc.config import load_transcripts  # noqa: E402
-from rc.evals import metrics  # noqa: E402
-from rc.evals.judges import HeuristicJudge, citation_validity  # noqa: E402
+from rc import generate_data
+from rc.agent import LocalAgent
+from rc.config import load_transcripts
+from rc.evals import metrics
+from rc.evals.judges import HeuristicJudge, citation_validity
 
 
 def setup_module(_module):
@@ -26,9 +26,12 @@ def test_search_surfaces_relevant_theme():
     agent = LocalAgent()
     transcripts = load_transcripts()
     # use the canonical eval question for the mobile theme
-    questions = {q["theme"]: q["text"] for q in __import__("json").loads(
-        (Path(__file__).resolve().parents[1] / "src/rc/data/questions.json").read_text()
-    )}
+    questions = {
+        q["theme"]: q["text"]
+        for q in __import__("json").loads(
+            (Path(__file__).resolve().parents[1] / "src/rc/data/questions.json").read_text()
+        )
+    }
     ans = agent.answer(questions["mobile"], k=6)
     relevant = metrics.relevant_transcripts_for("mobile", transcripts)
     # a mobile transcript should appear near the top, and the top of the ranking

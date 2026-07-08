@@ -14,7 +14,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
-from rc.agent import LocalAgent, MCPAgent  # noqa: E402
+from rc.agent import LocalAgent, MCPAgent
 
 
 def _print(ans) -> None:
@@ -31,10 +31,7 @@ def main() -> None:
     use_mcp = "--mcp" in args
     args = [a for a in args if a != "--mcp"]
     question = args[0] if args else "What frustrates users about onboarding and setup?"
-    if use_mcp:
-        ans = asyncio.run(MCPAgent().answer(question))
-    else:
-        ans = LocalAgent().answer(question)
+    ans = asyncio.run(MCPAgent().answer(question)) if use_mcp else LocalAgent().answer(question)
     _print(ans)
 
 

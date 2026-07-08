@@ -47,7 +47,7 @@ class MockModel:
     def synthesize(self, question: str, quotes: list[dict]) -> str:
         if not quotes:
             return "No relevant participant quotes were retrieved for this question."
-        intro = f"Across the interviews, several participants spoke to this question."
+        intro = "Across the interviews, several participants spoke to this question."
         body = []
         for q in quotes:
             snippet = q["text"].strip()

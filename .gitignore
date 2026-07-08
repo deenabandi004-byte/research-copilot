@@ -1,5 +1,25 @@
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtualenv
 .venv/
+venv/
+env/
+
+# Secrets and local run artifacts
 .env
 eval_report.json
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store

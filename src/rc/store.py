@@ -19,10 +19,10 @@ from .embeddings import Embedder
 
 @dataclass
 class Chunk:
-    chunk_id: str        # e.g. "GQ-003#2"
-    transcript_id: str   # e.g. "GQ-003"
+    chunk_id: str  # e.g. "GQ-003#2"
+    transcript_id: str  # e.g. "GQ-003"
     turn_index: int
-    speaker: str         # "participant" or "interviewer"
+    speaker: str  # "participant" or "interviewer"
     text: str
     persona: str
     primary_theme: str
@@ -69,7 +69,7 @@ class VectorStore:
         self._matrix: np.ndarray | None = None
         self._by_id: dict[str, Chunk] = {}
 
-    def index(self, chunks: list[Chunk]) -> "VectorStore":
+    def index(self, chunks: list[Chunk]) -> VectorStore:
         self.chunks = chunks
         self._by_id = {c.chunk_id: c for c in chunks}
         self.embedder.fit([c.text for c in chunks])
